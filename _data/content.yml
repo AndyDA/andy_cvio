@@ -51,15 +51,15 @@ about:
 
   download:
     text: "Download CV"
-    link: "https://www.dropbox.com/s/k06agipxn94kiz6/Resume%20-%20Andy.pdf?dl=0"
+    link: "https://drive.google.com/file/d/1zUZPsUapdkc5EBxHSgNVE16RgHk7fkHo/view"
 
   download_sec:
     text: "Download Portofolio"
-    link: "https://www.dropbox.com/scl/fi/cdu9qpgjo3f35a1ijdszb/Portfolio-by-Adrian-Obreja-A4.pdf?rlkey=07r1rgdhhcdmzdixtmiklz4qb&dl=0"
+    link: "https://drive.google.com/file/d/18yFmGgfstkg6aNJxFFZVgWo6cnrXZoVt/view"
     
   download_third:
     text: "Download Portofolio HQ <400Mb"
-    link: "https://www.dropbox.com/scl/fi/zbnr7as1b7wo6l8n72b8w/Portfolio-by-Adrian-Obreja-A4-_hq.pdf?rlkey=0azguk565q9v7po4phu05fc07&dl=0"
+    link: "https://drive.google.com/file/d/16_FzNVTTn9gcoJJub2DfuAkdEAtNQXkA/view"
 
 ### Services [ services ]
 services:
@@ -349,6 +349,8 @@ team:
       #     icon: "fab fa-dribbble"
 
     - image: "assets/img/skills/technology_skills.jpg"
+    - image: "assets/img/skills/ai_skills.jpg"
+    - image: "assets/img/skills/network_skills.jpg"
 
 # ### Testimonials [ testimonials ]
 # testimonials:
