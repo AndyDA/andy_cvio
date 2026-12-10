@@ -10,8 +10,6 @@ tags: Figma Design Tools Alternatives
 excerpt_separator: <!--more-->
 ---
 
-![A warm editorial illustration of several design-tool windows grouped into camps — an open-source canvas, a native app, an AI generator — with one option, a plain-text design-to-code pipeline, lifted out and held in a green selection frame](assets/img/blog/figma-alternatives.webp)
-
 Here's the honest thing the listicles won't open with: **no single tool replaces Figma outright.** Figma is a deep, real-time, multiplayer design canvas, and most "best Figma alternatives" posts that promise a drop-in swap are selling you a feature comparison that falls apart the first week. The useful question isn't "what replaces Figma" — it's *which part of Figma are you actually trying to leave?* Price? The canvas itself? Lock-in? The gap between a design and shipped code? Different answers point at completely different tools.
 
 <!--more-->
