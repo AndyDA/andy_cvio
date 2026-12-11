@@ -19,10 +19,13 @@
       width: 110px;
       text-align: center;
       height: 38px;
-      border: 1px solid white;
-      border-radius: 3px;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      background: #21262d;
+      color: #e6edf3;
+      cursor: pointer;
       position: absolute;
-      top: 20px;
-      right: 20px;
+      top: 7px;
+      right: 12px;
     }
   }

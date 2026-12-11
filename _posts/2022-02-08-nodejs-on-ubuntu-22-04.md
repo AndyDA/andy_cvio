@@ -45,7 +45,7 @@ Press `Y` when prompted to confirm installation. If you are prompted to restart 
   $ node -v
 ```
 Output
-```  
+```bash  
   v12.22.9
 ```
 If the package in the repositories suits your needs, this is all you need to do to get set up with Node.js. In most cases, you’ll also want to also install `npm`, the Node.js package manager. You can do this by installing the `npm` package with `apt`:
@@ -85,7 +85,7 @@ Verify that you’ve installed the new version by running `node` with the `-v` v
   $ node -v
 ```
 Output
-```  
+```bash  
   v17.6.0
 ```
 The NodeSource `nodejs` package contains both the `node` binary and `npm`, so you don’t need to install `npm` separately.

@@ -2624,6 +2624,35 @@
 	text-decoration: underline;
 }
 
+.single-post-text table, .comment-text table {
+	thead th {
+		border-bottom: 2px solid $active_color;
+	}
+	tbody tr:nth-child(even) td {
+		background: rgba(255,255,255,0.02);
+	}
+	tbody tr:hover td {
+		background: rgba(255,255,255,0.04);
+	}
+	td strong, td b {
+		color: $light_color;
+	}
+	td a {
+		color: $active_color;
+	}
+}
+
+@media (max-width: 720px) {
+	.single-post-text table, .comment-text table {
+		display: block;
+		overflow-x: auto;
+		-webkit-overflow-scrolling: touch;
+		th, td {
+			padding: 10px 14px;
+		}
+	}
+}
+
 blockquote {
 	margin: 25px 0;
 	padding: 0 0 0 20px;

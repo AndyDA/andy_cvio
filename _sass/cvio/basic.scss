@@ -748,27 +748,34 @@ ul ul, ol ol, ul ol, ol ul {
 
 /* - Code */
 code {
-	// font-family: $default_font;
-	font-family: 'Courier New', Courier, Monospace;
-	padding: 0 4px;
-	// font-style: italic;
-	color: #999;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-size: 85%;
+	padding: 0.2em 0.4em;
+	color: $light_color;
+	background: rgba(110, 118, 129, 0.1);
+	border-radius: 6px;
 	text-decoration: none;
-	display: inline-block;
-	vertical-align: middle;
-	overflow: auto;
-	max-width: 100%;
-	// white-space: nowrap;
 }
 
 pre {
-	background: #f6f6f6;
-	font-family: $default_font;
+	background: #161b22;
+	color: #e6edf3;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-size: 14px;
+	line-height: 1.45;
 	margin: 30px 0;
-	padding: 30px;
+	padding: 16px;
+	border: 1px solid #30363d;
+	border-radius: 6px;
 	max-width: 100%;
 	overflow: auto;
 	white-space: pre;
+	code {
+		background: transparent;
+		color: inherit;
+		font-size: inherit;
+		padding: 0;
+	}
 }
 
 mark, ins {
@@ -782,35 +789,40 @@ table {
 	margin: 30px 0;
 	padding: 0;
 	border-collapse: collapse;
-	background: #fcfcfc;
+	background: $default_bg;
+	color: $default_color;
+	border: 1px solid $lines_color;
 }
 
 table caption {
-	padding: 6px 0;
-	background: #f6f6f6;
+	padding: 10px 20px;
+	background: $extra_bg;
+	color: $extra_color;
 	font-size: $extra_small_size;
+	border: 1px solid $lines_color;
 }
 
 th {
-	color: #999;
-	padding: 10px 20px;
+	color: $light_color;
+	background: $extra_bg;
+	padding: 12px 20px;
 	font-size: 12px;
 	font-weight: 700;
 	text-align: left;
-	border: 4px solid #FFF;
+	border: 1px solid $lines_color;
 	text-transform: uppercase;
 }
 
 th a {
-	color: #999;
+	color: $light_color;
 }
 
 td {
-	border: 4px solid $white_color;
+	border: 1px solid $lines_color;
 	padding: 10px 20px;
-	color: #363636;
-	font-size: 13px;
-	background: #f6f6f6;
+	color: $default_color;
+	font-size: $small_size;
+	background: transparent;
 }
 
 td.pad {
