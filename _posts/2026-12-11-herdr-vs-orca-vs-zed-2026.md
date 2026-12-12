@@ -4,7 +4,7 @@ title: "Herdr vs Orca vs Zed: Best Tool for AI Coding Agents (2026)"
 date: 2026-12-11
 category:
   - AI Tools
-image: assets/img/blog/herdr-vs-orca-vs-zed.webp
+image: assets/img/blog/herdr-vs-orca-vs-zed.png
 author: Andy
 tags: AI Agents Terminal Editors Comparison
 excerpt_separator: <!--more-->
@@ -150,7 +150,7 @@ brew install --cask stablyai/orca/orca
 
 On Arch Linux it is in the AUR:
 
-```
+```bash
 yay -S stably-orca-bin
 ```
 
